@@ -1,0 +1,9 @@
+
+RELATÓRIO DE EXECUÇÃO - RPA PEDIDOS
+------------------------------------
+Data: 11/02/2026 13:49:07
+
+Total processado: 6
+Aprovados: 4
+Erros: 2
+Taxa de sucesso: 66.67%

@@ -1,0 +1,24 @@
+2026-02-11 13:37:54,234 - ERROR - Erro durante execução: [Errno 2] No such file or directory: 'dados/pedidos.xlsx'
+2026-02-11 13:38:11,486 - ERROR - Erro durante execução: [Errno 2] No such file or directory: 'dados/pedidos.xlsx'
+2026-02-11 13:40:36,006 - INFO - Processo executado com sucesso.
+2026-02-11 13:46:09,757 - INFO - Linha 0 aprovada.
+2026-02-11 13:46:09,758 - INFO - Linha 1 aprovada.
+2026-02-11 13:46:09,758 - WARNING - Linha 2 com dados inválidos.
+2026-02-11 13:46:09,758 - INFO - Linha 3 aprovada.
+2026-02-11 13:46:09,758 - WARNING - Linha 4 com dados inválidos.
+2026-02-11 13:46:09,758 - INFO - Linha 5 aprovada.
+2026-02-11 13:46:09,786 - INFO - Relatório gerado com sucesso.
+2026-02-11 13:48:37,605 - INFO - Linha 0 aprovada.
+2026-02-11 13:48:37,605 - INFO - Linha 1 aprovada.
+2026-02-11 13:48:37,606 - WARNING - Linha 2 com dados inválidos.
+2026-02-11 13:48:37,606 - INFO - Linha 3 aprovada.
+2026-02-11 13:48:37,606 - WARNING - Linha 4 com dados inválidos.
+2026-02-11 13:48:37,606 - INFO - Linha 5 aprovada.
+2026-02-11 13:48:37,623 - INFO - Relatório gerado com sucesso.
+2026-02-11 13:49:07,132 - INFO - Linha 0 aprovada.
+2026-02-11 13:49:07,132 - INFO - Linha 1 aprovada.
+2026-02-11 13:49:07,132 - WARNING - Linha 2 com dados inválidos.
+2026-02-11 13:49:07,132 - INFO - Linha 3 aprovada.
+2026-02-11 13:49:07,133 - WARNING - Linha 4 com dados inválidos.
+2026-02-11 13:49:07,133 - INFO - Linha 5 aprovada.
+2026-02-11 13:49:07,146 - INFO - Relatório gerado com sucesso.
